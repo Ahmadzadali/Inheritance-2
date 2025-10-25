@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Inheritance2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc5ee73689ba88228827dcab33220873873f2d5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Inheritance2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Inheritance2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,16 +7,16 @@
       "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|solutionrelative:inheritance2\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BA9FB81F-F6B9-4106-B3BD-18634F1F3E5F}|Inheritance2\\Inheritance2.csproj|c:\\users\\murad\\source\\repos\\inheritance2\\inheritance2\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,13 +34,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Bird.cs",
               "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Models\\Bird.cs",
               "RelativeDocumentMoniker": "Inheritance2\\Models\\Bird.cs",
               "ToolTip": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Models\\Bird.cs",
               "RelativeToolTip": "Inheritance2\\Models\\Bird.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-25T16:14:05.964Z",
               "EditorCaption": ""
@@ -53,14 +53,13 @@
               "RelativeDocumentMoniker": "Inheritance2\\Models\\Cat.cs",
               "ToolTip": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Models\\Cat.cs",
               "RelativeToolTip": "Inheritance2\\Models\\Cat.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T16:11:10.748Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T16:11:10.748Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Dog.cs",
               "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Models\\Dog.cs",
               "RelativeDocumentMoniker": "Inheritance2\\Models\\Dog.cs",
@@ -68,8 +67,7 @@
               "RelativeToolTip": "Inheritance2\\Models\\Dog.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T16:05:50.738Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T16:05:50.738Z"
             },
             {
               "$type": "Document",
@@ -79,10 +77,9 @@
               "RelativeDocumentMoniker": "Inheritance2\\Models\\Animal.cs",
               "ToolTip": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Models\\Animal.cs",
               "RelativeToolTip": "Inheritance2\\Models\\Animal.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T16:00:25.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T16:00:25.994Z"
             },
             {
               "$type": "Document",
@@ -92,7 +89,7 @@
               "RelativeDocumentMoniker": "Inheritance2\\Program.cs",
               "ToolTip": "C:\\Users\\Murad\\source\\repos\\Inheritance2\\Inheritance2\\Program.cs*",
               "RelativeToolTip": "Inheritance2\\Program.cs*",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-25T15:59:50.422Z",
               "EditorCaption": ""

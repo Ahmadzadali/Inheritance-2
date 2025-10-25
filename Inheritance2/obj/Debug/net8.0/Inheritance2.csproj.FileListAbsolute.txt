@@ -12,3 +12,4 @@ C:\Users\Murad\source\repos\Inheritance2\Inheritance2\obj\Debug\net8.0\refint\In
 C:\Users\Murad\source\repos\Inheritance2\Inheritance2\obj\Debug\net8.0\Inheritance2.pdb
 C:\Users\Murad\source\repos\Inheritance2\Inheritance2\obj\Debug\net8.0\Inheritance2.genruntimeconfig.cache
 C:\Users\Murad\source\repos\Inheritance2\Inheritance2\obj\Debug\net8.0\ref\Inheritance2.dll
+C:\Users\Murad\source\repos\Inheritance2\Inheritance2\obj\Debug\net8.0\Inheritance2.sourcelink.json
